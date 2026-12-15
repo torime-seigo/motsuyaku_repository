@@ -413,3 +413,9 @@ nav details[open] a {
     background-color: var(--color_black);
     border: solid 0.1rem var(--color_black);
 }
+
+/* Muse修正版：環境による文字の拡大率ブレを抑える（見た目の演出は維持） */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
