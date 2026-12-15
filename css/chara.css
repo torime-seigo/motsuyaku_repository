@@ -73,8 +73,6 @@
 *******************/
 .chara_intro summary {
     cursor: pointer;
-    /* ピッタリポリゴン */
-    clip-path: polygon(0 -1.4rem, 100% -1.4rem, 100% 3.1rem, 0 4.2rem);
     /* なぜかうまくいくゆるゆるポリゴン */
     clip-path: polygon(0 -10rem, 100% -10rem, 100% 10rem, 0 10rem);
 }
@@ -113,7 +111,7 @@
 }
 
 .chara_intro summary h2.B > * {
-    margin-right: 4rem;
+    margin-right: 5.5rem;
     padding: 0.2rem 1rem;
     border: solid 1.5px var(--color_red);
     outline: solid 2px var(--color_red);
@@ -183,12 +181,14 @@
 }
 
 .chara_intro_A .chara1 .text.memo {
+    z-index: 2;
     width: 58%;
     top: 8rem;
     padding-left: 1.2em;
 }
 
 .chara_intro_A .chara1 .tatie {
+    z-index: 1;
     width: 90%;
     right: -14%;
 }
@@ -255,24 +255,28 @@
     position: relative;
     justify-content: center;
     top: 0.2rem;
-    left: -1rem;
-    width: 8rem;
+    left: -0.5rem;
+    width: 7rem;
     height: 6rem;
-    font-size: 1.1rem;
+    font-size: 1rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
     transform: rotate(-2deg);
 }
 .chara_intro_A .chara2 .profile.A p span{
     display: block;
     position: absolute;
-    width: 8rem;
+    width: 7rem;
     top: 3rem;
     font-size: 0.7rem;
+    line-height: 1.25;
 }
 
 .chara_intro_A .chara2 .profile.B ul {
     position: relative;
-    height: 6rem;
+    min-height: 6rem;
     margin: 1rem auto;
+    padding: 1.15rem 0 0.9rem;
     border: solid 0.4rem var(--color_l_main);
     border-radius: 1.2rem;
 }
@@ -284,12 +288,10 @@
     background: var(--color_white);
 }
 .chara_intro_A .chara2 .profile.B li > ul > p {
-    position: relative;
-    top: 0.2rem;
-/*    font-size: 0.9rem;*/
-    color:var(--color_ink);
+    display: block;
     padding: 0 1rem;
-    height: 5rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
 }
 
 /*
@@ -340,6 +342,7 @@
 .chara_intro_A .area.chara3 dd {
     display: inline-block;
     padding: 0 1.6rem;
+    overflow-wrap: anywhere;
     font-family: var(--font_ZenKurenaido);
 }
 .chara_intro_A .area.chara3 dd h3{
@@ -385,6 +388,7 @@
 }
 .chara_intro_A .area.chara4 .message p{
     padding: 0.6rem;
+    overflow-wrap: anywhere;
     background: var(--color_white);
     font-size: 0.9rem;
     border-radius: 0.5rem;
@@ -392,6 +396,8 @@
     font-weight: 600;
 }
 .chara_intro_A .area.chara4 aside{
+    padding-right: 0.4rem;
+    overflow-wrap: anywhere;
     text-align: right;
     font-weight: 600;
     color: var(--color_d_main);
@@ -444,18 +450,12 @@
     margin-bottom: 3rem;
     width: 8rem;
 }
-.chara_intro_B chara1.kuronuri{
-    display: inline-block;
-    margin-top: 2rem;
-    width: auto;
-}
 .chara_intro_B .chara1 dl {
     text-align: center;
     margin: 1rem auto;
 }
 .chara_intro_B .chara1 dl * {
     display: inline-block;
-    /*    border: solid 2px red;*/
 }
 
 .chara_intro_B .chara1 dl > dt {
@@ -476,44 +476,3 @@
     margin:0.5rem;
 }
 
-/* Muse修正版：アイテムのはみ出し・見切れ演出は維持し、文字だけ切れないようにする */
-.chara_intro summary h2.B > * {
-    margin-right: 5.5rem;
-}
-.chara_intro_A .chara1 .text.memo {
-    z-index: 2;
-}
-.chara_intro_A .chara1 .tatie {
-    z-index: 1;
-}
-.chara_intro_A .chara2 .profile.A p {
-    left: -0.5rem;
-    width: 7rem;
-    font-size: 1rem;
-    line-height: 1.25;
-    overflow-wrap: anywhere;
-}
-.chara_intro_A .chara2 .profile.A p span {
-    width: 7rem;
-    line-height: 1.25;
-}
-.chara_intro_A .chara2 .profile.B ul {
-    height: auto;
-    min-height: 6rem;
-    padding-bottom: 0.8rem;
-}
-.chara_intro_A .chara2 .profile.B li > ul > p {
-    height: auto;
-    line-height: 1.45;
-    overflow-wrap: anywhere;
-}
-.chara_intro_A .area.chara3 dd {
-    overflow-wrap: anywhere;
-}
-.chara_intro_A .area.chara4 .message p,
-.chara_intro_A .area.chara4 aside {
-    overflow-wrap: anywhere;
-}
-.chara_intro_A .area.chara4 aside {
-    padding-right: 0.4rem;
-}
