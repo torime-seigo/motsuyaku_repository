@@ -419,3 +419,9 @@ html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
 }
+
+/* はみ出した演出部分で横スクロールさせず、表示幅は画面幅のままにする */
+html,
+body {
+    overflow-x: clip;
+}
