@@ -208,6 +208,8 @@
 
 .chara_intro_A .chara1 .layer-toggle {
     z-index: 4;
+    width: auto;
+    white-space: nowrap;
     right: 0.8rem;
     top: 5.6rem;
     padding: 0.25rem 0.7rem;
