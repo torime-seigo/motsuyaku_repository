@@ -186,7 +186,6 @@
     top: 8rem;
     padding-left: 1.2em;
     cursor: pointer;
-    transition: opacity 0.25s;
 }
 
 .chara_intro_A .chara1 .tatie {
@@ -204,7 +203,6 @@
 
 .chara_intro_A .chara1.tatie-front .text.memo {
     z-index: 1;
-    opacity: 0.18;
 }
 
 
