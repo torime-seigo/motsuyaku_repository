@@ -185,12 +185,40 @@
     width: 58%;
     top: 8rem;
     padding-left: 1.2em;
+    cursor: pointer;
+    transition: opacity 0.25s;
 }
 
 .chara_intro_A .chara1 .tatie {
     z-index: 1;
     width: 90%;
     right: -14%;
+    cursor: pointer;
+}
+
+/* タップで紹介文と立ち絵の重なり順を切り替える */
+.chara_intro_A .chara1.tatie-front .tatie {
+    z-index: 3;
+}
+
+.chara_intro_A .chara1.tatie-front .text.memo {
+    z-index: 1;
+    opacity: 0.18;
+}
+
+.chara_intro_A .chara1 .layer-toggle {
+    z-index: 4;
+    right: 0.8rem;
+    top: 5.6rem;
+    padding: 0.25rem 0.7rem;
+    border: solid 1.5px var(--color_d_main);
+    border-radius: 0.4rem;
+    background: var(--color_l_sub);
+    color: var(--color_ink);
+    font-family: var(--font_YuseiMagic);
+    font-size: 0.75rem;
+    transform: rotate(3deg);
+    cursor: pointer;
 }
 
 .chara_intro_A .chara2 {
