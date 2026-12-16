@@ -84,16 +84,13 @@ function renderIntro(data) {
   intro.append(document.createElement("br"));
 }
 
-// 紹介文と立ち絵をタップすると、重なり順が入れ替わる。
+// 立ち絵をタップすると立ち絵が前へ、紹介文をタップすると紹介文が前へ出る。
 function setupLayerToggle() {
   const area = document.querySelector(".chara_intro_A .chara1");
-  const button = document.getElementById("layer-toggle");
-  area.addEventListener("click", (event) => {
-    if (!event.target.closest("#intro-text, #standing-image, #layer-toggle")) return;
-    const front = area.classList.toggle("tatie-front");
-    button.setAttribute("aria-pressed", String(front));
-    button.textContent = front ? "タップで文章" : "タップで立ち絵";
-  });
+  document.getElementById("standing-image")
+    .addEventListener("click", () => area.classList.add("tatie-front"));
+  document.getElementById("intro-text")
+    .addEventListener("click", () => area.classList.remove("tatie-front"));
 }
 
 // Favorite：行ごとに丸いカードを並べる。「補足」は小さい注釈。
