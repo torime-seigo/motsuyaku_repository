@@ -155,7 +155,7 @@ async function main() {
   if (!response.ok) throw new Error(`data/${characterId()}.json: ${response.status}`);
   const data = await response.json();
 
-  // 配色テーマは common.css のクラス（例: .MSD）で切り替える。
+  // 配色テーマはキャラIDで切り替える。
   document.documentElement.className = data.theme || "";
 
   renderDocument(data);
