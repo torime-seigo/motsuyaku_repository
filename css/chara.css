@@ -475,3 +475,45 @@
     display: inline-block;
     margin:0.5rem;
 }
+
+/* Muse修正版：アイテムのはみ出し・見切れ演出は維持し、文字だけ切れないようにする */
+.chara_intro summary h2.B > * {
+    margin-right: 5.5rem;
+}
+.chara_intro_A .chara1 .text.memo {
+    z-index: 2;
+}
+.chara_intro_A .chara1 .tatie {
+    z-index: 1;
+}
+.chara_intro_A .chara2 .profile.A p {
+    left: -0.5rem;
+    width: 7rem;
+    font-size: 1rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+.chara_intro_A .chara2 .profile.A p span {
+    width: 7rem;
+    line-height: 1.25;
+}
+.chara_intro_A .chara2 .profile.B ul {
+    height: auto;
+    min-height: 6rem;
+    padding-bottom: 0.8rem;
+}
+.chara_intro_A .chara2 .profile.B li > ul > p {
+    height: auto;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+.chara_intro_A .area.chara3 dd {
+    overflow-wrap: anywhere;
+}
+.chara_intro_A .area.chara4 .message p,
+.chara_intro_A .area.chara4 aside {
+    overflow-wrap: anywhere;
+}
+.chara_intro_A .area.chara4 aside {
+    padding-right: 0.4rem;
+}
