@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" class="MSD">
+<html lang="ja">
 
 <head>
     <meta charset="UTF-8">
@@ -7,7 +7,7 @@
     <title>没薬結社 資料庫</title>
     <link rel="stylesheet" href="./css/common.css">
     <link rel="stylesheet" href="./css/chara.css">
-
+    <script src="./js/character.js" defer></script>
 </head>
 
 <body>
@@ -27,6 +27,7 @@
             </details>
         </nav>
     </header>
+    <!-- 文章は data/<id>.json から js/character.js が流し込む。直し方は data/README.md -->
     <main>
         <details class="chara_intro">
             <summary>
@@ -38,306 +39,46 @@
                 <div class="back"></div>
                 <div class="bunsho chara1">
                     <div class="header">
-                        <p>管理ID：SUB0000<span class="kuronuri">　　　　　　</span></p>
-                        <p>Last updated：8 years ago</p>
+                        <p id="doc-id"></p>
+                        <p id="doc-updated"></p>
                     </div>
-                    <img src="img/chara_img/MSD_2.jpg">
-                    <div class="kuronuri">　　　　　　　　<br></div>
-                    <div class="kuronuri">　　　　　　　　　　　　</div>
-                    <dl>
-                        <dt>Name</dt>
-                        <dd>Undefined</dd>
-                        <dt>Age</dt>
-                        <dd>10</dd>
-                        <dt>Sex</dt>
-                        <dd>M</dd>
-                        <dt>Blood Type</dt>
-                        <dd><span class="kuronuri">　　</span></dd>
-                        <dt>Date of birth</dt>
-                        <dd>Undefined</dd>
-                        <dt>Place of birth</dt>
-                        <dd>Undefined</dd>
-                        <dt>Type</dt>
-                        <dd>Subject</dd>
-                        <dt>Storage location</dt>
-                        <dd>LOST</dd>
-                        <dt>Storage Status</dt>
-                        <dd>LOST</dd>
-                    </dl>
+                    <img id="doc-photo">
+                    <div id="doc-redacted-lines"></div>
+                    <dl id="doc-profile"></dl>
                     <div class="remarks">
                         <h2>Remarks</h2>
-                        <p>※保管状況不明。速やかに状況を確認すること。<br>
-                        鎮静のため、<span class="kuronuri">　　　　　　</span>を継続投与すること。</p>
-                        <p><span class="kuronuri">　　　　　</span>投与<br>
-                        <span class="kuronuri">　　　　　　　</span>投与<br><span class="kuronuri">　　　　　　</span>投与<br><span class="kuronuri">　　　　　</span>投与<br></p>
+                        <div id="remarks-body"></div>
                     </div>
                 </div>
             </div>
         </details>
         <div class="chara_intro_A">
             <div class="houganB">
-                <img class="main" src="img/chara_img/MSD_1.png">
+                <img class="main" id="main-image">
                 <div class="area chara1">
                     <div class="husen mm font_deco">
-                        <h2><span>そばだ　まさただ</span>側田 真忠</h2>
+                        <h2 id="character-name"></h2>
                     </div>
-                    <p class="text memo font_ZenKurenaido position_L">のんきで単純。穏やかでおおらかで力持ち。あまり深く考えないし、何事にも動じない。<br><br>なにかを始めるような積極性はさほどない代わりに、なんにでも乗っかって楽しむ方。いたずらも好む。<br><br>活動量の高さや気前の良さも相まって、積善倶楽部のメンバーは彼を「大きい犬のような男」だと言う。<br></p>
-                    <img class="tatie position_R" src="img/chara_img/tatie_masa.png">
+                    <p class="text memo font_ZenKurenaido position_L" id="intro-text"></p>
+                    <img class="tatie position_R" id="standing-image">
                 </div>
             </div>
             <div class="area chara2 houganW">
                 <h2>PROFILE</h2>
                 <h3>Favorite</h3>
-                <div class="profile A">
-                    <li>
-                        <ul>
-                            <h3>たべもの</h3>
-                            <p>　焼いた肉、<br>小籠包？</p>
-                        </ul>
-                        <ul>
-                            <h3>のみもの</h3>
-                            <p>水</p>
-                        </ul>
-                        <ul>
-                            <h3>ひと</h3>
-                            <p>活きのいいやつ<br>　<span>疲れないやつとか<br>反応がでかいやつとか</span></p>
-                        </ul>
-                    </li>
-                    <li>
-                        <ul>
-                            <h3>ファッション</h3>
-                            <p>動きやすさと<br>ポッケ重視</p>
-                        </ul>
-                        <ul>
-                            <h3>ばしょ</h3>
-                            <p>そのへんの<br>でかい木の上</p>
-                        </ul>
-                        <ul>
-                            <h3>あそび</h3>
-                            <p>高鬼<br>　<span>みんなを高いとこに<br>乗せられるから</span></p>
-                        </ul>
-                    </li>
-                </div>
+                <div class="profile A" id="favorite-list"></div>
                 <h3>Question</h3>
-                <div class="profile B">
-                    <li>
-                        <ul>
-                            <h3>自分の チャームポイントは？</h3>
-                            <p>うーん？あ、胸筋！！<br>この前ほめられたし、なんかよく触られるし...？</p>
-                        </ul>
-                        <ul>
-                            <h3>最近 ほしいものは？</h3>
-                            <p>ほしいもん、ないぜ！あー、どうしてもっていうなら<br>おれがもう一人ほしい！陸と海みたいに。え、だめ？<br>じゃあ子どもかな！おれの二世！え、これもまずい？</p>
-                        </ul>
-                        <ul>
-                            <h3>一日だけ だれかになれるなら？</h3>
-                            <p>うわー！全員なりてえ！頭のいいやつになりたい！<br>貴丈になったら、あいつのなやみとか分かんのかな？</p>
-                        </ul>
-                    </li>
-                </div>
+                <div class="profile B" id="question-list"></div>
             </div>
 
             <div class="area chara3">
                 <div class="note">
                     <h2 class="fuchi_lm">とあるオフの１日</h2>
-                    <ul>
-                        <li>
-                            <dt>5:00
-                            </dt>
-                            <dd>
-                                <h3>暁人と早朝ランニング</h3>
-                                <p>隣山につながる橋で別れ、一人で戻る。</p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>6:00</dt>
-                            <dd>
-                                <p>灯将屋の朝ご飯をつまみ食い。かつおぶしを１パックもらう。</p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>7:00</dt>
-                            <dd>
-                                <p>へにょへにょ突っ立って寝ている海を発見。支える。</p>
-                            </dd>
-                        </li>
-                        <li class='work'>
-                            <dt>9:00</dt>
-                            <dd>
-                                <h3>陸・海・暁人とカードゲーム</h3>
-                                <p>堅実な防御型のデッキで繰り上げ２位。</p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>10:30</dt>
-                            <dd>
-                                <h3>掃除</h3>
-                                <p>床拭きのついでに、外壁によじ登って窓を拭く。</p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>12:00</dt>
-                            <dd>
-                                <p>昼食を陸・海・暁人の皿からつまみ食い。</p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>13:00</dt>
-                            <dd>
-                                <h3>十尺の部屋の模様替え
-                                </h3>
-                                <p>やがてファッションショーが始まる。<br>意見を求められ「全部いい」と返答。
-                                </p>
-                            </dd>
-                        <li>
-                            <dt>15:00</dt>
-                            <dd>
-                                <p>リビングに人が集まっているので接近。<br>レモンを食べて悶絶する。そのまま食べるものではないらしい。
-                                </p>
-                            </dd>
-                        <li>
-                            <dt>16:00</dt>
-                            <dd>
-                                <h3>基地と周辺のパトロール</h3>
-                                <p>基地内、庭、周辺を見回る。<br>買い物から帰ってくる２人を発見し、荷物持ちを手伝う。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>17:00</dt>
-                            <dd>
-                                <p>洗濯物を取り込んでたたむ。<br>カマキリが出てきたので捕獲し、陸の首元に放つ。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>19:00</dt>
-                            <dd>
-                                <p>夕食。相変わらずちょっとずつ、つまみ食い。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>19:30</dt>
-                            <dd>
-                                <p>地下で本を漁る。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>20:30</dt>
-                            <dd>
-                                <h3>風呂</h3>
-                                <p>陸と海が背中を流してくれるというので、お言葉に甘える。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>22:00</dt>
-                            <dd>
-                                <h3>散歩</h3>
-                                <p>涼みがてら、基地の明かりが届く範囲をうろうろする。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>22:30</dt>
-                            <dd>
-                                <h3>貴丈を救出</h3>
-                                <p>アトリエの入り口に積もった荷物をどける。お礼に手のひらサイズの馬の彫刻をもらう。
-                                </p>
-                            </dd>
-                        </li>
-                        <li>
-                            <dt>26:00</dt>
-                            <dd>
-                                <p>基地が寝静まったことを確認し、就寝</p>
-                            </dd>
-                        </li>
-                    </ul>
+                    <ul id="schedule-list"></ul>
                 </div>
             </div>
             <div class="area chara4 dot">
-                <h2><span class="marker_ls">みんなからのコメント</span></h2>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_riku.png">
-                    </div>
-                    <div class="message">
-                        <p>最初はなんも知らないムチムチの無知だったけど、あっという間に同じ感覚で笑えるようになった悪友！吸収力？がやばい！！</p>
-                        <aside>おまえのおかげでムチムチの既知だぜ</aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_akit.png">
-                    </div>
-                    <div class="message">
-                        <p>正直で真っ直ぐで、気持ちのいいヤツ。本気でぶつかれる貴重な相手だ。朝っぱらから元気がいいとこも悪くねェ。</p>
-                        <aside>ライバルってやつだな！また相撲とろうぜ！</aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_kai.png">
-                    </div>
-                    <div class="message">
-                        <p>にいちゃんとか暁人とはちがう頼もしさがあって、
-                            守られたい男ランキング暫定１位だけど、やんちゃすぎる日もあるかも。。。</p>
-                        <aside>おーい、これ見た陸と暁人がすねてたぜ</aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_ren.png">
-                    </div>
-                    <div class="message">
-                        <p>力は強くとも粗暴ではないですし、感情に流されない温和な方です。まあ、デリカシーに欠けるところはありますが...
-                            。</p>
-                        <aside>つまり、おまえと真逆ってことだな！
-                        </aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_ai.png">
-                    </div>
-                    <div class="message">
-                        <p>優しくて力持ち、一家に一台ほしいよねー☆<br>裏表とかないけど、ちょっかい出す相手は選んでるな～ってカンジ。やる～！</p>
-                        <aside>まさか！そんなにおれかしこくないぜ？へへ...
-                        </aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_eri.png">
-                    </div>
-                    <div class="message">
-                        <p>よくお庭で会うの。あと、飛んでいるときも会うの。飛んでて会える人ってほかにいないからうれしいわ。</p>
-                        <aside>みんなも木の上とか来りゃいいのにな
-                        </aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_gin.png">
-                    </div>
-                    <div class="message">
-                        <p>いい身体してるよねえ。でもちょっと力押しが過ぎるかな。ボクがせっかく道ふさいでたチェスト、移動させたでしょ？</p>
-                        <aside>あれ通せんぼだったのか！どけといたぜ
-                        </aside>
-                    </div>
-                </div>
-                <div class="comment">
-                    <div class="img_wrapper">
-                        <img src="img/chara_img/icon_tojo.png">
-                    </div>
-                    <div class="message">
-                        <p>元気があって大変よろしい。性根のまっすぐな強い子やね。前みたいな生活せんでええように、おいちゃんがなんとかしたるわ。</p>
-                        <aside>前の生活に戻ったら戻ったで、強く生きるぜ
-                        </aside>
-                    </div>
-                </div>
+                <h2 id="comments-heading"><span class="marker_ls">みんなからのコメント</span></h2>
             </div>
         </div>
     </main>
