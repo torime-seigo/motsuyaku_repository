@@ -6,11 +6,11 @@
  "紹介文": "人懐っこく、かまわれるのが大好き。要領の良い世話焼きおにいちゃん。\nクラスじゃイケメン扱いだが、それ以上にナルシストでお調子者。イジられるのも大歓迎。\nめんどくさがりで欲望に正直。自分にも他人にも甘いけど、特に弟の海にはべたべたである。",
  "画像": {
   "メイン": {
-   "src": "img/chara_img/MSD_1.png",
+   "src": "img/chara_img/header_RKU.jpg",
    "alt": ""
   },
   "立ち絵": {
-   "src": "img/chara_img/tatie_masa.png",
+   "src": "img/chara_img/tatieRKU.png",
    "alt": ""
   },
   "資料写真": {
@@ -98,7 +98,7 @@
  "コメント": [
   {
    "アイコン": {
-    "src": "img/chara_img/icon_masa.png",
+    "src": "img/chara_img/iconMSD.png",
     "alt": ""
    },
    "本文": "お兄ちゃんぶってるのに甘えんぼうだし最年少組なんだぜ！おもしれ〜！",
@@ -106,7 +106,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_kai.png",
+    "src": "img/chara_img/iconKAI.png",
     "alt": ""
    },
    "本文": "年々かまってちゃん度が増してる気がする。ダル絡みがだるすぎる",
@@ -114,7 +114,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_akit.png",
+    "src": "img/chara_img/iconAKT.png",
     "alt": ""
    },
    "本文": "だらしのねえ奴だが、悪い奴じゃあねえ。俺らの間じゃ貴重な渉外役だな",
@@ -130,7 +130,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_ai.png",
+    "src": "img/chara_img/iconAII.png",
     "alt": ""
    },
    "本文": "なんかいつもどこにでもいて気兼ねないカンジ。雰囲気ゆるくていいよね〜",
@@ -138,7 +138,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_eri.png",
+    "src": "img/chara_img/iconRSL.png",
     "alt": ""
    },
    "本文": "まっすぐに優しい人よ。お休みの日によく中から外までうろうろしてるわ。",
@@ -146,7 +146,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_gin.png",
+    "src": "img/chara_img/iconGIN.png",
     "alt": ""
    },
    "本文": "ボクに興味持ってるの、素直に態度に出してくれて可愛い♡",
@@ -154,7 +154,7 @@
   },
   {
    "アイコン": {
-    "src": "img/chara_img/icon_tojo.png",
+    "src": "img/chara_img/iconTJY.png",
     "alt": ""
    },
    "本文": "居るだけで空気が和らぐ明るい子や。背負い込みすぎんようにと、ちょっと軽率なところは痛い目見んようにな。",
