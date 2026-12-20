@@ -6,12 +6,17 @@
 * ・Yusei Magic：　太めの手書き風
 */
 @import url('https://fonts.googleapis.com/css2?family=Sacramento&family=Zen+Kurenaido&family=New+Tegomin&family=Yusei+Magic&family=Dela+Gothic+One&display=swap');
+/* フォント候補（未採用。使うときは必要な分だけ上の@importへ移す）
+   ・Slackside One：ポスター風。漢字なし（かな・英数字用）
+   ・WDXL Lubrifont JP N：極太で角ばった工業系サイン風。字形は要確認
+   ・Yuji Syuku（佑字 肅）：承認印・手書き注釈のアクセント用
+@import url('https://fonts.googleapis.com/css2?family=Slackside+One&family=WDXL+Lubrifont+JP+N&family=Yuji+Syuku&display=swap');
+*/
 :root {
     --font_DelaGothic: "Dela Gothic One";
     --font_NewTegomin: "New Tegomin", serif;
     --font_YuseiMagic: "Yusei Magic", sans-serif;
     --font_ZenKurenaido: "Zen Kurenaido", sans-serif;
-    /* TODO：使いたいフォントの読み込み文を、コメントアウトしたうえでメモっておく */
 }
 /* Googleフォント_基本フォント設定 */
 .font_DelaGothic {

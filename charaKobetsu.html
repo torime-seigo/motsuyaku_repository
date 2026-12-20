@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>没薬結社 資料庫</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/chara.css">
+    <script src="./js/character.js" defer></script>
+</head>
+
+<body>
+    <div class="background"></div>
+    <header>
+        <nav>
+            <a href=index.html><img src="img/common_img/logo.png" loading="lazy" alt="没薬結社ロゴ"></a>
+            <details>
+                <summary> ≡ </summary>
+                <div class="files">
+                    <div class="file">
+                        <a href="chara.html"><span class="text_deco">｜　キャラ紹介　　　　｜　　　　　　</span></a>
+                    </div>
+                    <div class="file">
+                        <a href=""><span class="text_deco">｜　世界観紹介(未作成)｜　　　　　　</span></a>
+                    </div>
+                    <div class="file">
+                        <a href=""><span class="text_deco">｜　(未作成)　　　　　｜　　　　　　</span></a>
+                    </div>
+                </div>
+            </details>
+        </nav>
+    </header>
+    <!-- 文章は data/<id>.json から js/character.js が流し込む。直し方は data/README.md -->
+    <main>
+        <p id="load-status" role="status" aria-live="polite">資料を取り出しﾁｭｳ…</p>
+        <noscript>
+            <p class="load-status-error">JavaScriptが無効のため、資料を表示できません。</p>
+        </noscript>
+        <details class="chara_intro">
+            <summary>
+                <h2 class="A font_deco">キャラ紹介</h2>
+                <h2 class="B"><span>厳 秘</span></h2>
+            </summary>
+
+            <div class="chara_intro_B">
+                <div class="back"></div>
+                <div class="bunsho chara1">
+                    <div class="header">
+                        <p>管理ID：SUB<span id="doc-id"></span></p>
+                        <p>Last updated：<span id="doc-updated"></span></p>
+                    </div>
+                    <img id="doc-photo">
+                    <div id="doc-redacted-lines"></div>
+                    <dl id="doc-profile">
+                        <dt>Name</dt>
+                        <dd data-profile="Name"></dd>
+                        <dt>Age</dt>
+                        <dd data-profile="Age"></dd>
+                        <dt>Sex</dt>
+                        <dd data-profile="Sex"></dd>
+                        <dt>Blood Type</dt>
+                        <dd data-profile="Blood Type"></dd>
+                        <dt>Date of birth</dt>
+                        <dd data-profile="Date of birth"></dd>
+                        <dt>Place of birth</dt>
+                        <dd data-profile="Place of birth"></dd>
+                        <dt>Type</dt>
+                        <dd data-profile="Type"></dd>
+                        <dt>Storage location</dt>
+                        <dd data-profile="Storage location"></dd>
+                        <dt>Storage Status</dt>
+                        <dd data-profile="Storage Status"></dd>
+                    </dl>
+                    <div class="remarks">
+                        <h2>Remarks</h2>
+                        <div id="remarks-body"></div>
+                    </div>
+                </div>
+            </div>
+        </details>
+        <div class="chara_intro_A">
+            <div class="houganB">
+                <img class="main" id="main-image">
+                <div class="area chara1">
+                    <div class="husen mm font_deco">
+                        <h2 id="character-name"></h2>
+                    </div>
+                    <p class="text memo font_ZenKurenaido position_L" id="intro-text"></p>
+                    <img class="tatie position_R" id="standing-image">
+                </div>
+            </div>
+            <div class="area chara2 houganWhite">
+                <h2>PROFILE</h2>
+                <h3>Favorite</h3>
+                <div class="profile A" id="favorite-list">
+                    <li>
+                        <ul>
+                            <h3>たべもの</h3>
+                            <p data-favorite="たべもの"></p>
+                        </ul>
+                        <ul>
+                            <h3>のみもの</h3>
+                            <p data-favorite="のみもの"></p>
+                        </ul>
+                        <ul>
+                            <h3>ひと</h3>
+                            <p data-favorite="ひと"></p>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <h3>ファッション</h3>
+                            <p data-favorite="ファッション"></p>
+                        </ul>
+                        <ul>
+                            <h3>ばしょ</h3>
+                            <p data-favorite="ばしょ"></p>
+                        </ul>
+                        <ul>
+                            <h3>あそび</h3>
+                            <p data-favorite="あそび"></p>
+                        </ul>
+                    </li>
+                </div>
+                <h3>Question</h3>
+                <div class="profile B" id="question-list">
+                    <li>
+                        <ul>
+                            <h3>自分の チャームポイントは？</h3>
+                            <p data-question></p>
+                        </ul>
+                        <ul>
+                            <h3>最近 ほしいものは？</h3>
+                            <p data-question></p>
+                        </ul>
+                        <ul>
+                            <h3>一日だけ だれかになれるなら？</h3>
+                            <p data-question></p>
+                        </ul>
+                    </li>
+                </div>
+            </div>
+
+            <div class="area chara3">
+                <div class="note">
+                    <h2 class="fuchi_lm">とあるオフの１日</h2>
+                    <ul id="schedule-list"></ul>
+                </div>
+            </div>
+            <div class="area chara4 dot">
+                <h2 id="comments-heading"><span class="marker_ls">みんなからのコメント</span></h2>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
