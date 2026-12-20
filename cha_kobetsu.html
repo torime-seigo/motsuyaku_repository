@@ -34,6 +34,8 @@
     </header>
     <!-- 文章は data/<id>.json から js/character.js が流し込む。直し方は data/README.md -->
     <main>
+        <p id="load-status" role="status" aria-live="polite">資料を取り出しﾁｭｳ…</p>
+        <noscript><p class="load-status-error">JavaScriptが無効のため、資料を表示できません。</p></noscript>
         <details class="chara_intro">
             <summary>
                 <h2 class="A font_deco">キャラ紹介</h2>
@@ -44,12 +46,31 @@
                 <div class="back"></div>
                 <div class="bunsho chara1">
                     <div class="header">
-                        <p id="doc-id"></p>
-                        <p id="doc-updated"></p>
+                        <p>管理ID：SUB<span id="doc-id"></span></p>
+                        <p>Last updated：<span id="doc-updated"></span></p>
                     </div>
                     <img id="doc-photo">
                     <div id="doc-redacted-lines"></div>
-                    <dl id="doc-profile"></dl>
+                    <dl id="doc-profile">
+                        <dt>Name</dt>
+                        <dd data-profile="Name"></dd>
+                        <dt>Age</dt>
+                        <dd data-profile="Age"></dd>
+                        <dt>Sex</dt>
+                        <dd data-profile="Sex"></dd>
+                        <dt>Blood Type</dt>
+                        <dd data-profile="Blood Type"></dd>
+                        <dt>Date of birth</dt>
+                        <dd data-profile="Date of birth"></dd>
+                        <dt>Place of birth</dt>
+                        <dd data-profile="Place of birth"></dd>
+                        <dt>Type</dt>
+                        <dd data-profile="Type"></dd>
+                        <dt>Storage location</dt>
+                        <dd data-profile="Storage location"></dd>
+                        <dt>Storage Status</dt>
+                        <dd data-profile="Storage Status"></dd>
+                    </dl>
                     <div class="remarks">
                         <h2>Remarks</h2>
                         <div id="remarks-body"></div>
@@ -71,9 +92,53 @@
             <div class="area chara2 houganWhite">
                 <h2>PROFILE</h2>
                 <h3>Favorite</h3>
-                <div class="profile A" id="favorite-list"></div>
+                <div class="profile A" id="favorite-list">
+                    <li>
+                        <ul>
+                            <h3>たべもの</h3>
+                            <p data-favorite="たべもの"></p>
+                        </ul>
+                        <ul>
+                            <h3>のみもの</h3>
+                            <p data-favorite="のみもの"></p>
+                        </ul>
+                        <ul>
+                            <h3>ひと</h3>
+                            <p data-favorite="ひと"></p>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <h3>ファッション</h3>
+                            <p data-favorite="ファッション"></p>
+                        </ul>
+                        <ul>
+                            <h3>ばしょ</h3>
+                            <p data-favorite="ばしょ"></p>
+                        </ul>
+                        <ul>
+                            <h3>あそび</h3>
+                            <p data-favorite="あそび"></p>
+                        </ul>
+                    </li>
+                </div>
                 <h3>Question</h3>
-                <div class="profile B" id="question-list"></div>
+                <div class="profile B" id="question-list">
+                    <li>
+                        <ul>
+                            <h3>自分の チャームポイントは？</h3>
+                            <p data-question></p>
+                        </ul>
+                        <ul>
+                            <h3>最近 ほしいものは？</h3>
+                            <p data-question></p>
+                        </ul>
+                        <ul>
+                            <h3>一日だけ だれかになれるなら？</h3>
+                            <p data-question></p>
+                        </ul>
+                    </li>
+                </div>
             </div>
 
             <div class="area chara3">

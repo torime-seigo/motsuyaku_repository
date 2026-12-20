@@ -60,9 +60,8 @@ function renderDocument(data) {
     redacted.append(line);
   });
 
-  const table = document.getElementById("doc-profile");
-  doc["プロフィール表"].forEach(({ "項目": label, "値": value }) => {
-    table.append(el("dt", "", label), richText("dd", "", value));
+  document.querySelectorAll("[data-profile]").forEach((slot) => {
+    appendRichText(slot, doc["プロフィール表"][slot.dataset.profile]);
   });
 
   const remarks = document.getElementById("remarks-body");
@@ -93,30 +92,20 @@ function setupLayerToggle() {
     .addEventListener("click", () => area.classList.remove("tatie-front"));
 }
 
-// Favorite：行ごとに丸いカードを並べる。「補足」は小さい注釈。
+// Favorite：見出しはHTML側の固定。データの「補足」は小さい注釈になる。
 function renderFavorite(data) {
-  const list = document.getElementById("favorite-list");
-  data["Favorite"].forEach((row) => {
-    const li = el("li");
-    row.forEach((item) => {
-      const card = el("ul");
-      const body = richText("p", "", item["本文"]);
-      if (item["補足"]) body.append(richText("span", "", item["補足"]));
-      card.append(el("h3", "", item["見出し"]), body);
-      li.append(card);
-    });
-    list.append(li);
+  document.querySelectorAll("[data-favorite]").forEach((slot) => {
+    const item = data["Favorite"][slot.dataset.favorite];
+    appendRichText(slot, item["本文"]);
+    if (item["補足"]) slot.append(richText("span", "", item["補足"]));
   });
 }
 
+// Question：質問文はHTML側の固定。データは回答を上から順に並べる。
 function renderQuestion(data) {
-  const li = el("li");
-  data["Question"].forEach((item) => {
-    const card = el("ul");
-    card.append(el("h3", "", item["質問"]), richText("p", "", item["回答"]));
-    li.append(card);
+  document.querySelectorAll("[data-question]").forEach((slot, index) => {
+    appendRichText(slot, data["Question"][index]);
   });
-  document.getElementById("question-list").append(li);
 }
 
 // とあるオフの１日：「見出し」は省略可、「強調": true で work クラスが付く。
@@ -165,9 +154,13 @@ async function main() {
   renderQuestion(data);
   renderSchedule(data);
   renderComments(data);
+
+  document.getElementById("load-status").remove();
 }
 
 main().catch((error) => {
   console.error(error);
-  document.getElementById("intro-text").textContent = "文章データを読み込めませんでした。";
+  const status = document.getElementById("load-status");
+  status.textContent = "資料を取り出せませんでした。再読み込みしてください。";
+  status.classList.add("load-status-error");
 });
