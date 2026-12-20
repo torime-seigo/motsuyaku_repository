@@ -200,25 +200,25 @@
     height: 0.2rem;
     width: 38%;
 }
-.chara_intro_A .chara2 li>ul>h3 {
+.chara_intro_A .chara2 .card>h3 {
     position: absolute;
     font-size: 1rem;
 }
-.chara_intro_A .chara2 .profile.A>li {
+.chara_intro_A .chara2 .profile.A>.row {
     display: flex;
     margin: 1rem auto;
 }
-.chara_intro_A .chara2 .profile.A>li>ul {
+.chara_intro_A .chara2 .profile.A .card {
     width: 6rem;
     height: 6rem;
     border-radius: 3rem;
     background: color-mix(in srgb, var(--color_unique_B) 30%, transparent 40%);
     position: relative;
 }
-.chara_intro_A .chara2 .profile.A ul * {
+.chara_intro_A .chara2 .profile.A .card * {
     text-align: center;
 }
-.chara_intro_A .chara2 .profile.A>li>ul>h3 {
+.chara_intro_A .chara2 .profile.A .card>h3 {
     top: -0.5rem;
 }
 .chara_intro_A .chara2 p {
@@ -247,7 +247,7 @@
     font-size: 0.7rem;
     line-height: 1.25;
 }
-.chara_intro_A .chara2 .profile.B ul {
+.chara_intro_A .chara2 .profile.B .card {
     position: relative;
     min-height: 6rem;
     margin: 1rem auto;
@@ -255,13 +255,13 @@
     border: solid 0.4rem var(--color_aux_light);
     border-radius: 1.2rem;
 }
-.chara_intro_A .chara2 .profile.B li>ul>h3 {
+.chara_intro_A .chara2 .profile.B .card>h3 {
     width: auto;
     margin: 0 auto;
     top: -0.8rem;
     background: var(--color_base);
 }
-.chara_intro_A .chara2 .profile.B li>ul>p {
+.chara_intro_A .chara2 .profile.B .card>p {
     display: block;
     padding: 0 1rem;
     line-height: 1.45;

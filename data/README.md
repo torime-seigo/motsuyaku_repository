@@ -17,7 +17,7 @@
 
 ## 新しいキャラを足す
 
-1. `data/charaKobetsuMSD.json` をコピーして `data/<id>.json` を作り、中身を書き換えます（`id` も合わせます）。
+1. `data/charaKobetsuMSD.json` をコピーして `data/charaKobetsu<id>.json` を作り、中身を書き換えます（`id` も合わせます）。
 2. ページは `charaKobetsu.html?id=<id>` で開けます。指定なしのときは `MSD` が表示されます。
 3. 目次（`chara.html`）からリンクを張ります。
 

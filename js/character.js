@@ -1,4 +1,4 @@
-// キャラ個別ページ：data/<id>.json を読んで、型（charaKobetsu.html）に文章を流し込む。
+// キャラ個別ページ：data/charaKobetsu<id>.json を読んで、型（charaKobetsu.html）に文章を流し込む。
 // 文章の直し方は data/README.md を参照。
 
 const DEFAULT_ID = "MSD";
@@ -141,7 +141,7 @@ function renderComments(data) {
 
 async function main() {
   const response = await fetch(`data/charaKobetsu${characterId()}.json`);
-  if (!response.ok) throw new Error(`data/${characterId()}.json: ${response.status}`);
+  if (!response.ok) throw new Error(`data/charaKobetsu${characterId()}.json: ${response.status}`);
   const data = await response.json();
 
   // 配色テーマはキャラIDで切り替える。
