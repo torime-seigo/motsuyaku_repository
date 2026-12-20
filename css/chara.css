@@ -159,6 +159,7 @@
 .chara_intro_A .chara1 .text.memo {
     z-index: 2;
     width: 58%;
+    min-height: 17rem;
     top: 8rem;
     padding-left: 1.2em;
     cursor: pointer;
@@ -249,7 +250,7 @@
 }
 .chara_intro_A .chara2 .profile.B .card {
     position: relative;
-    min-height: 6rem;
+    min-height: 6.5rem;
     margin: 1rem auto;
     padding: 1.15rem 0 0.9rem;
     border: solid 0.4rem var(--color_aux_light);
@@ -279,6 +280,7 @@
     transform: rotate(-1deg);
 }
 .chara_intro_A .area.chara3 ul {
+    min-height: 56rem;
     font-size: 0.9rem;
     margin-top: 1rem;
     margin-left: 15%;
@@ -330,6 +332,7 @@
     font-size: 1.6rem;
 }
 .chara_intro_A .area.chara4 .comment {
+    min-height: 10rem;
     display: flex;
     align-items: center;
     width: 94%;
