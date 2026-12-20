@@ -76,7 +76,7 @@
 }
 .chara_intro summary h2.A {
     z-index: 2;
-    background: var(--color_aux);
+    background: var(--color_aux_light);
     transform: rotate(6deg);
     font-family: var(--font_DelaGothic);
     color: var(--color_unique_A);
@@ -212,7 +212,7 @@
     width: 6rem;
     height: 6rem;
     border-radius: 3rem;
-    background: color-mix(in srgb, var(--color_aux) 60%, transparent 40%);
+    background: color-mix(in srgb, var(--color_unique_B) 30%, transparent 40%);
     position: relative;
 }
 .chara_intro_A .chara2 .profile.A ul * {
@@ -224,7 +224,7 @@
 .chara_intro_A .chara2 p {
     display: flex;
     align-items: center;
-    color: var(--color_ink);
+    color: var(--color_aux_dark);
     font-family: var(--font_YuseiMagic);
 }
 .chara_intro_A .chara2 .profile.A p {
@@ -252,7 +252,7 @@
     min-height: 6rem;
     margin: 1rem auto;
     padding: 1.15rem 0 0.9rem;
-    border: solid 0.4rem var(--color_aux);
+    border: solid 0.4rem var(--color_aux_light);
     border-radius: 1.2rem;
 }
 .chara_intro_A .chara2 .profile.B li>ul>h3 {
@@ -444,7 +444,7 @@
     margin: 1rem auto;
     padding: 0.4rem 1rem;
     background: var(--color_sheet);
-    color: var(--color_ink);
+    color: var(--color_aux_dark);
     font-family: var(--font_NewTegomin);
     transform: rotate(-1deg);
 }
