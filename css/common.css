@@ -11,6 +11,7 @@
     --font_NewTegomin: "New Tegomin", serif;
     --font_YuseiMagic: "Yusei Magic", sans-serif;
     --font_ZenKurenaido: "Zen Kurenaido", sans-serif;
+    /* TODO：使いたいフォントの読み込み文を、コメントアウトしたうえでメモっておく */
 }
 /* Googleフォント_基本フォント設定 */
 .font_DelaGothic {
@@ -58,21 +59,21 @@
     --color_craft: #d6c3a0;
     --color_sheet: #EAECFA;
     --color_red: #AA3322;
-    /*港湾管理局・秘密輸送機関*/
-    --color_ink:#315B60;
-    --color_base:#E8E1CF;
-    --color_base_sub:#292F32;
-    --color_accent:#C66F45;
-    --color_aux:#A7B1A0;
+    /* 港湾管理局・秘密輸送機関 */
+    --color_ink: #315B60;
+    --color_base: #E8E1CF;
+    --color_base_sub: #292F32;
+    --color_accent: #C66F45;
+    --color_aux: #A7B1A0;
+    /* TODO ほかのテーマも、同じ変数名で追加する */
 }
 .MSD {
     --color_ink: #45513d;
     --color_base: #efebe0;
-    --color_unique_A:#91a44e;
+    --color_unique_A: #91a44e;
     --color_unique_B: #c8c285;
-    --color_aux:#cfdbc0;
+    --color_aux: #cfdbc0;
 }
-
 /* 汎用設定 */
 html {
     font-size: 3.2vw;
@@ -97,11 +98,12 @@ body *,
     font-weight: normal;
     vertical-align: middle;
 }
-body > * {
+body>* {
     overflow: hidden;
     text-align: center;
 }
-h2,h3 {
+h2,
+h3 {
     font-size: 1.24em;
     font-family: var(--font_DelaGothic);
 }
@@ -118,7 +120,6 @@ summary {
 summary::-webkit-details-marker {
     display: none;
 }
-
 /* 基本レイアウト整理
     1ページをheaderとmainで構成
 */
@@ -127,7 +128,7 @@ header {
     position: relative;
     line-height: 4rem;
 }
-header > * {
+header>* {
     position: fixed;
 }
 main {
@@ -135,10 +136,10 @@ main {
     position: relative;
     top: 4rem;
 }
-.background{
+.background {
     position: fixed;
     width: 100%;
-    height:100vh;
+    height: 100vh;
     background-image: url(../img/common_img/back.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -153,10 +154,10 @@ nav::before {
     content: "";
     position: fixed;
     top: 0;
-    left: 0; 
+    left: 0;
     width: 100vw;
     height: 4rem;
-    background: var(--color_base_sub); 
+    background: var(--color_base_sub);
 }
 nav img {
     z-index: 1;
@@ -170,12 +171,13 @@ nav details {
     /* サマリボタンとメニュー */
     position: absolute;
     background: var(--color_base_sub);
-    text-align: right; /* ボタンを右端に */
+    text-align: right;
+    /* ボタンを右端に */
     color: var(--color_aux);
     top: 0;
-    left: 0; 
-    width: 100%; 
-    min-height: 4rem; 
+    left: 0;
+    width: 100%;
+    min-height: 4rem;
 }
 nav summary {
     /*サマリボタン*/
@@ -190,22 +192,25 @@ nav summary {
 nav details[open] {
     color: var(--color_accent);
 }
-nav details .files { 
-    display: flex; 
-    flex-direction: column; 
-    align-items: flex-start; 
-    gap: 1.6rem; /* 各メニューの間隔 */
-    width: 100%; 
-    height: auto; 
-    padding: 2rem 0 1rem; 
+nav details .files {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.6rem;
+    /* 各メニューの間隔 */
+    width: 100%;
+    height: auto;
+    padding: 2rem 0 1rem;
 }
-nav details .file { 
-    position: relative;/* ::before の配置基準 */
-    width: 100vw; 
-    height: 5rem; /*ファイルの高さ*/
+nav details .file {
+    position: relative;
+    /* ::before の配置基準 */
+    width: 100vw;
+    height: 5rem;
+    /*ファイルの高さ*/
 }
 /* 長方形の本体 */
-nav details .file a{
+nav details .file a {
     position: relative;
     z-index: 1;
     display: block;
@@ -216,21 +221,24 @@ nav details .file a{
     background: var(--color_white);
     color: var(--color_ink);
 }
-nav details .text_deco { 
+nav details .text_deco {
     position: absolute;
     top: 50%;
     left: 50%;
     display: block;
     width: max-content;
     height: max-content;
-    white-space: nowrap; /*改行を禁止する*/
-    writing-mode: vertical-rl; /* 縦書き指定 */
-    text-orientation: mixed; /* 縦書き時の方向 */
+    white-space: nowrap;
+    /*改行を禁止する*/
+    writing-mode: vertical-rl;
+    /* 縦書き指定 */
+    text-orientation: mixed;
+    /* 縦書き時の方向 */
     line-height: 1;
     transform: translate(-50%, -50%) rotate(-90deg);
     font-size: 1.6rem;
     font-family: var(--font_YuseiMagic);
-  }
+}
 /* 上に伸びる台形 */
 nav details .file::before {
     content: "";
@@ -239,9 +247,9 @@ nav details .file::before {
     bottom: calc(100% - 1px);
     background: color-mix(in srgb, var(--color_craft) 60%, black 40%);
     clip-path: polygon(0 100%, 15% 0, 85% 0, 100% 100%);
-    left: 0; 
-    width: 100%; 
-    height: 1.5rem; 
+    left: 0;
+    width: 100%;
+    height: 1.5rem;
 }
 /*要素の傾き*/
 nav details .file:nth-child(2n+1) {
@@ -251,11 +259,18 @@ nav details .file:nth-child(2n) {
     transform: rotate(-2deg);
 }
 /* 上の項目ほど手前 */
-nav details .file:nth-child(1)  { z-index: 10; }
-nav details .file:nth-child(2)  { z-index: 9; }
-nav details .file:nth-child(3)  { z-index: 8; }
-nav details .file:nth-child(4)  { z-index: 7; }
-
+nav details .file:nth-child(1) {
+    z-index: 10;
+}
+nav details .file:nth-child(2) {
+    z-index: 9;
+}
+nav details .file:nth-child(3) {
+    z-index: 8;
+}
+nav details .file:nth-child(4) {
+    z-index: 7;
+}
 /*
     エリア
     コンテンツの下地になる領域
@@ -268,13 +283,13 @@ nav details .file:nth-child(4)  { z-index: 7; }
     margin: 2rem auto;
     padding: 1rem;
 }
-.position_R { 
+.position_R {
     /* 右寄せ */
     position: relative;
     right: -2rem;
     transform: rotate(2deg);
 }
-.position_L { 
+.position_L {
     /* 左寄せ */
     position: relative;
     left: -2rem;
@@ -290,7 +305,6 @@ nav details .file:nth-child(4)  { z-index: 7; }
     width: 80%;
     padding: 2rem;
 }
-
 /*
     デザイン
     注意：基本的にpaddingやmarginを設定しないこと
@@ -308,12 +322,11 @@ nav details .file:nth-child(4)  { z-index: 7; }
     background-repeat: repeat;
     background-position: left top;
 }
-
 .houganB {
-/* ユニークカラーの均一な細い方眼 */
+    /* ユニークカラーの均一な細い方眼 */
     background: var(--color_base);
-    background-image: linear-gradient(0deg, var(--color_unique_A,--color_aud) 0.04rem, transparent 0.04rem),
-        linear-gradient(90deg, var(--color_unique_A,--color_aud) 0.04rem, transparent 0.04rem);
+    background-image: linear-gradient(0deg, var(--color_unique_A, --color_aud) 0.04rem, transparent 0.04rem),
+        linear-gradient(90deg, var(--color_unique_A, --color_aud) 0.04rem, transparent 0.04rem);
     background-size: 3rem 3rem;
     background-repeat: repeat;
     background-position: center center;
@@ -343,7 +356,8 @@ nav details .file:nth-child(4)  { z-index: 7; }
     border-left: solid 2rem var(--color_white);
     color: var(--color_base);
 }
-.husen * ,.shadow{
+.husen *,
+.shadow {
     /* 付箋などの影演出 */
     text-shadow:
         1px 1px 0px var(--color_unique_A), -1px -1px 0px var(--color_unique_A),
@@ -362,7 +376,6 @@ nav details .file:nth-child(4)  { z-index: 7; }
     box-shadow: 0 1.2px 1.2px rgba(0, 0, 0, 0.4);
     line-height: 1.6rem;
 }
-
 .note {
     background: var(--color_base);
     height: inherit;
@@ -383,20 +396,19 @@ nav details .file:nth-child(4)  { z-index: 7; }
         1px 0px 0px var(--color_unique_A), -1px 0px 0px var(--color_unique_A),
         0px 1px 0px var(--color_unique_A), 0px -1px 0px #000;
 }
-
 .kuronuri {
     display: inline;
     width: inherit;
     background-color: var(--color_black);
     border: solid 0.1rem var(--color_black);
 }
-
 /* Muse修正版：環境による文字の拡大率ブレを抑える（見た目の演出は維持） */
 html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
 }
 /* はみ出した演出部分で横スクロールさせず、表示幅は画面幅のままにする */
-html,body {
+html,
+body {
     overflow-x: clip;
 }

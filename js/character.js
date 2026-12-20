@@ -1,7 +1,7 @@
-// キャラ個別ページ：data/<id>.json を読んで、型（cha_kobetsu.html）に文章を流し込む。
+// キャラ個別ページ：data/<id>.json を読んで、型（charaKobetsu.html）に文章を流し込む。
 // 文章の直し方は data/README.md を参照。
 
-const DEFAULT_ID = "masatada";
+const DEFAULT_ID = "MSD";
 
 // URLの ?id= でキャラを切り替える。指定がなければデフォルト。
 function characterId() {
@@ -140,7 +140,7 @@ function renderComments(data) {
 }
 
 async function main() {
-  const response = await fetch(`data/${characterId()}.json`);
+  const response = await fetch(`data/charaKobetsu${characterId()}.json`);
   if (!response.ok) throw new Error(`data/${characterId()}.json: ${response.status}`);
   const data = await response.json();
 

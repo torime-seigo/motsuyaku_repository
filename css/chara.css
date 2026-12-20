@@ -1,12 +1,9 @@
 /*
 *　キャラリストの設定
-*
 */
-
 .chara_list_wrapper {
     width: 80%;
 }
-
 .chara_list_midashi {
     padding: 2rem;
     margin-top: 2rem;
@@ -23,7 +20,6 @@
     border-radius: 1rem;
     background: var(--color_base);
 }
-
 .chara_list_sheet {
     display: block;
     position: relative;
@@ -32,62 +28,52 @@
     border: 1px solid;
     background: var(--color_base);
 }
-
 .chara_list_sheet .cha_icon {
     display: inline-block;
     width: 42%;
 }
-
 /* 疑似ランダム配置 */
 .chara_list_wrapper .cha_icon:nth-child(2n+1) {
     margin-bottom: 2rem;
     transform: rotate(-6deg);
 }
-
 .chara_list_wrapper .cha_icon:nth-child(2n) {
     transform: rotate(12deg);
     margin-top: 2rem;
 }
-
 .chara_list_wrapper .cha_icon:nth-child(3n) {
     transform: rotate(-18deg);
     margin-bottom: 0;
     margin-left: 4%;
 }
-
 .chara_list_wrapper .cha_icon:nth-child(4n) {
     margin-top: 3rem;
     margin-right: 4%;
 }
-
-/********************
+/*
     キャラ個別紹介
-********************/
+*/
 .chara_intro {
     position: relative;
     top: 2em;
 }
-
-/*******************
+/*
     切り替え部
-*******************/
+*/
 .chara_intro summary {
     cursor: pointer;
     /* なぜかうまくいくゆるゆるポリゴン */
     clip-path: polygon(0 -10rem, 100% -10rem, 100% 10rem, 0 10rem);
 }
-
 .chara_intro summary::-webkit-details-marker {
     display: none;
 }
-
-.chara_intro summary > * {
+.chara_intro summary>* {
     position: absolute;
     padding: 1rem;
     border: 1px solid gray;
     padding-bottom: 6em;
 }
-
 .chara_intro summary h2.A {
     z-index: 2;
     background: var(--color_aux);
@@ -96,7 +82,6 @@
     color: var(--color_unique_A);
     font-size: 2rem;
 }
-
 .chara_intro summary h2.B {
     z-index: 1;
     width: 120%;
@@ -105,12 +90,11 @@
     background: var(--color_craft);
     text-align: right;
     color: var(--color_red);
-    clip-path: polygon(0 0, 80% -10rem, 100% 100%, 0 100%);    
+    clip-path: polygon(0 0, 80% -10rem, 100% 100%, 0 100%);
     font-family: var(--font_NewTegomin);
     font-weight: 600;
 }
-
-.chara_intro summary h2.B > * {
+.chara_intro summary h2.B>* {
     margin-right: 5.5rem;
     padding: 0.2rem 1rem;
     border: solid 1.5px var(--color_red);
@@ -118,23 +102,18 @@
     outline-offset: 2.6px;
     border-radius: 0.3rem;
 }
-
 .chara_intro[open] summary {
     clip-path: none;
 }
-
 .chara_intro[open] summary h2.B {
     z-index: 3;
 }
-
-
 /********************
     A面
 ********************/
-.chara_intro_A > * {
+.chara_intro_A>* {
     z-index: 2;
 }
-
 .chara_intro_A .houganB {
     position: relative;
     width: 104%;
@@ -143,21 +122,19 @@
     transform: rotate(-2deg);
     height: 56em;
 }
-
 .chara_intro_A img.main {
     position: absolute;
     left: 0;
     top: 2.6em;
     transform: rotate(2deg);
 }
-.chara_intro_A .chara1{
+.chara_intro_A .chara1 {
     position: relative;
     top: -2rem;
 }
-.chara_intro_A .chara1 > * {
+.chara_intro_A .chara1>* {
     position: absolute;
 }
-
 .chara_intro_A .chara1 .husen.mm {
     z-index: 1;
     left: 1.2rem;
@@ -165,21 +142,20 @@
     width: 16rem;
     transform: rotate(-4deg);
 }
-.chara_intro_A .chara1 .husen.mm *{
+.chara_intro_A .chara1 .husen.mm * {
     text-align: center;
     font-family: 'Yusei Magic';
-    }
-.chara_intro_A .chara1 .husen.mm >*{ 
+}
+.chara_intro_A .chara1 .husen.mm>* {
     font-size: 1.8rem;
 }
-.chara_intro_A .chara1 .husen.mm span{
+.chara_intro_A .chara1 .husen.mm span {
     display: block;
     left: 1.2rem;
     font-size: 0.9rem;
     padding: 0;
     margin-bottom: -0.5rem;
 }
-
 .chara_intro_A .chara1 .text.memo {
     z-index: 2;
     width: 58%;
@@ -187,84 +163,71 @@
     padding-left: 1.2em;
     cursor: pointer;
 }
-
 .chara_intro_A .chara1 .tatie {
     z-index: 1;
     width: 90%;
     right: -14%;
     cursor: pointer;
 }
-
 /* タップで紹介文と立ち絵の重なり順を切り替える */
 .chara_intro_A .chara1.tatie-front .tatie {
     z-index: 3;
     pointer-events: none;
 }
-
 .chara_intro_A .chara1.tatie-front .text.memo {
     z-index: 1;
 }
-
-
 .chara_intro_A .chara2 {
     padding: 2rem;
     transform: rotate(1deg);
 }
-
-.chara_intro_A .chara2 > * {
+.chara_intro_A .chara2>* {
     color: var(--color_unique_A);
     font-size: 1rem;
 }
-.chara_intro_A .chara2 > h2 {
+.chara_intro_A .chara2>h2 {
     font-size: 2rem;
 }
-.chara_intro_A .chara2 > h3 {
+.chara_intro_A .chara2>h3 {
     align-items: center;
     display: flex;
     font-weight: 600;
 }
-
-.chara_intro_A .chara2 > h3::before,
-.chara_intro_A .chara2 > h3::after {
+.chara_intro_A .chara2>h3::before,
+.chara_intro_A .chara2>h3::after {
     background-color: var(--color_unique_A);
     content: '';
     height: 0.2rem;
     width: 38%;
 }
-
-.chara_intro_A .chara2 li > ul > h3 {
+.chara_intro_A .chara2 li>ul>h3 {
     position: absolute;
     font-size: 1rem;
 }
-
-.chara_intro_A .chara2 .profile.A > li {
+.chara_intro_A .chara2 .profile.A>li {
     display: flex;
     margin: 1rem auto;
 }
-
-.chara_intro_A .chara2 .profile.A > li > ul {
+.chara_intro_A .chara2 .profile.A>li>ul {
     width: 6rem;
     height: 6rem;
     border-radius: 3rem;
     background: color-mix(in srgb, var(--color_aux) 60%, transparent 40%);
     position: relative;
 }
-
 .chara_intro_A .chara2 .profile.A ul * {
     text-align: center;
 }
-
-.chara_intro_A .chara2 .profile.A > li > ul > h3 {
+.chara_intro_A .chara2 .profile.A>li>ul>h3 {
     top: -0.5rem;
 }
-
-.chara_intro_A .chara2 p{
+.chara_intro_A .chara2 p {
     display: flex;
     align-items: center;
-    color:var(--color_ink);
-    font-family: var(--font_YuseiMagic);    
+    color: var(--color_ink);
+    font-family: var(--font_YuseiMagic);
 }
-.chara_intro_A .chara2 .profile.A p{
+.chara_intro_A .chara2 .profile.A p {
     position: relative;
     justify-content: center;
     top: 0.2rem;
@@ -276,7 +239,7 @@
     overflow-wrap: anywhere;
     transform: rotate(-2deg);
 }
-.chara_intro_A .chara2 .profile.A p span{
+.chara_intro_A .chara2 .profile.A p span {
     display: block;
     position: absolute;
     width: 7rem;
@@ -284,7 +247,6 @@
     font-size: 0.7rem;
     line-height: 1.25;
 }
-
 .chara_intro_A .chara2 .profile.B ul {
     position: relative;
     min-height: 6rem;
@@ -293,45 +255,39 @@
     border: solid 0.4rem var(--color_aux);
     border-radius: 1.2rem;
 }
-
-.chara_intro_A .chara2 .profile.B li > ul > h3 {
+.chara_intro_A .chara2 .profile.B li>ul>h3 {
     width: auto;
     margin: 0 auto;
     top: -0.8rem;
     background: var(--color_base);
 }
-.chara_intro_A .chara2 .profile.B li > ul > p {
+.chara_intro_A .chara2 .profile.B li>ul>p {
     display: block;
     padding: 0 1rem;
     line-height: 1.45;
     overflow-wrap: anywhere;
 }
-
 /*
 *　キャラ紹介３
 *　とあるオフの１日
 */
 .chara_intro_A .chara3 {
     margin-top: -3rem;
-    
 }
-.chara_intro_A .chara3 > .note {
+.chara_intro_A .chara3>.note {
     width: 92%;
     transform: rotate(-1deg);
 }
-
 .chara_intro_A .area.chara3 ul {
     font-size: 0.9rem;
-    margin-top:1rem; 
+    margin-top: 1rem;
     margin-left: 15%;
     padding-left: 1rem;
     border-left: 0.3rem solid var(--color_unique_B);
 }
-
-.chara_intro_A .area.chara3 li > * {
+.chara_intro_A .area.chara3 li>* {
     margin: 0.5rem auto;
 }
-
 .chara_intro_A .area.chara3 dt {
     display: inline-block;
     width: 4rem;
@@ -340,7 +296,6 @@
     text-align: right;
     font-family: var(--font_DelaGothic);
 }
-
 .chara_intro_A .area.chara3 dt::after {
     content: "";
     position: absolute;
@@ -351,31 +306,30 @@
     border-radius: 1rem;
     background: var(--color_unique_B);
 }
-
 .chara_intro_A .area.chara3 dd {
     display: inline-block;
     padding: 0 1.6rem;
     overflow-wrap: anywhere;
     font-family: var(--font_ZenKurenaido);
 }
-.chara_intro_A .area.chara3 dd h3{
+.chara_intro_A .area.chara3 dd h3 {
     color: var(--color_unique_A);
-    font-family:  var(--font_YuseiMagic);
+    font-family: var(--font_YuseiMagic);
     font-weight: 600;
 }
 /*
 *　キャラ紹介４
 *　みんなからのコメント
 */
-.chara_intro_A .area.chara4{
+.chara_intro_A .area.chara4 {
     margin-top: -3rem;
     transform: rotate(1deg);
     padding-top: 2rem;
 }
-.chara_intro_A .area.chara4 h2{
+.chara_intro_A .area.chara4 h2 {
     font-size: 1.6rem;
 }
-.chara_intro_A .area.chara4 .comment{
+.chara_intro_A .area.chara4 .comment {
     display: flex;
     align-items: center;
     width: 94%;
@@ -383,23 +337,23 @@
     margin: 1rem auto;
     padding: 0.8rem 1rem 0.6rem 0.3rem;
 }
-.chara_intro_A .area.chara4 .comment:nth-child(2n){
+.chara_intro_A .area.chara4 .comment:nth-child(2n) {
     transform: rotate(-2deg);
-    margin-left: 0rem;        
+    margin-left: 0rem;
 }
-.chara_intro_A .area.chara4 .comment:nth-child(2n+1){
+.chara_intro_A .area.chara4 .comment:nth-child(2n+1) {
     transform: rotate(2deg);
     margin-left: 2rem;
 }
-.chara_intro_A .area.chara4 .img_wrapper{
+.chara_intro_A .area.chara4 .img_wrapper {
     position: relative;
     width: 26%;
     vertical-align: middle;
 }
-.chara_intro_A .area.chara4 img{
-    width:110%;
+.chara_intro_A .area.chara4 img {
+    width: 110%;
 }
-.chara_intro_A .area.chara4 .message p{
+.chara_intro_A .area.chara4 .message p {
     padding: 0.6rem;
     overflow-wrap: anywhere;
     background: var(--color_base);
@@ -408,7 +362,7 @@
     font-family: var(--font_ZenKurenaido);
     font-weight: 600;
 }
-.chara_intro_A .area.chara4 aside{
+.chara_intro_A .area.chara4 aside {
     padding-right: 0.4rem;
     overflow-wrap: anywhere;
     text-align: right;
@@ -417,7 +371,6 @@
     margin-top: -0.6rem;
     font-family: var(--font_YuseiMagic);
 }
-
 /********************
 * B面
 ********************/
@@ -425,13 +378,13 @@
     z-index: 4;
     position: absolute;
 }
-.chara_intro_B >*{
+.chara_intro_B>* {
     z-index: 1;
     position: absolute;
 }
-.chara_intro_B *{
+.chara_intro_B * {
     font-size: 0.8rem;
-    font-family: "Noto Serif",serif;
+    font-family: "Noto Serif", serif;
     font-weight: 600;
 }
 .chara_intro_B .back {
@@ -451,9 +404,8 @@
     top: 18rem;
     padding-bottom: 5rem;
     box-shadow: 0 2rem 3rem 1px;
-    
 }
-.chara_intro_B .chara1 .header *{
+.chara_intro_B .chara1 .header * {
     position: relative;
     font-size: 0.6rem;
 }
@@ -470,26 +422,22 @@
 .chara_intro_B .chara1 dl * {
     display: inline-block;
 }
-
-.chara_intro_B .chara1 dl > dt {
+.chara_intro_B .chara1 dl>dt {
     width: 40%;
     text-align: left;
 }
-
-.chara_intro_B .chara1 dl > dd {
+.chara_intro_B .chara1 dl>dd {
     width: 40%;
     text-align: right;
 }
-.chara_intro_B .chara1 .remarks{
-    width:81%;
+.chara_intro_B .chara1 .remarks {
+    width: 81%;
     margin-top: 3rem;
 }
-.chara_intro_B .chara1 .remarks p{
+.chara_intro_B .chara1 .remarks p {
     display: inline-block;
-    margin:0.5rem;
+    margin: 0.5rem;
 }
-
-
 /* 資料データの読み込み中・失敗時の表示 */
 #load-status {
     width: fit-content;

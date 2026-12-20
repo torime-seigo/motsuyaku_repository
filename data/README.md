@@ -1,12 +1,12 @@
 # キャラ紹介の文章データ
 
-個別ページ（`cha_kobetsu.html`）の文章は、キャラごとのJSONファイルに分かれています。
-見た目の型は `cha_kobetsu.html` と `css/` にあり、`js/character.js` が文章を流し込みます。
+個別ページ（`charaKobetsu.html`）の文章は、キャラごとのJSONファイルに分かれています。
+見た目の型は `charaKobetsu.html` と `css/` にあり、`js/character.js` が文章を流し込みます。
 プロフィール表の項目名、Favoriteの見出し、Questionの質問文など、全キャラ共通の固定ラベルはHTML側にあります。JSONには値だけを書きます。
 
 ## 文章を直す
 
-`data/masatada.json` のようなキャラ別ファイルを開いて、直したい項目の文章を書き換えます。
+`data/charaKobetsuMSD.json` のようなキャラ別ファイルを開いて、直したい項目の文章を書き換えます。
 
 - 改行したいところには `\n` と書きます（空行は `\n\n`）。
 - 黒塗りは `{"黒塗り": 6}` のように書きます。数字は黒塗りの幅（全角文字数）です。
@@ -17,8 +17,8 @@
 
 ## 新しいキャラを足す
 
-1. `data/masatada.json` をコピーして `data/<id>.json` を作り、中身を書き換えます（`id` も合わせます）。
-2. ページは `cha_kobetsu.html?id=<id>` で開けます。指定なしのときは `masatada` が表示されます。
+1. `data/charaKobetsuMSD.json` をコピーして `data/<id>.json` を作り、中身を書き換えます（`id` も合わせます）。
+2. ページは `charaKobetsu.html?id=<id>` で開けます。指定なしのときは `MSD` が表示されます。
 3. 目次（`chara.html`）からリンクを張ります。
 
 ## 配色テーマを足す
