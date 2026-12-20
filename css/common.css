@@ -47,14 +47,16 @@
         --color_craft:クラフト紙色
         --color_sheet:　清潔な文書色
         --color_red:　赤色（印鑑等）
-    2．テーマカラー　TODO：一つに絞る
+    2．テーマカラー（変数セットはこの7つを基本とする）
         --color_ink:　通常色のインク
         --color_base:　通常色の背景、サブデュード色のインク
         --color_base_sub:　サブデュード色の背景
         --color_accent: アクセント色
         --color_aux: サブカラー
-        2-1 検討中テーマ
-        　・港湾管理局・秘密輸送機関
+        --color_unique_A: キャラ色1（中間明度）
+        --color_unique_B: キャラ色2（中間明度）
+    サイト共通テーマは港湾管理局・秘密輸送機関（Notionデザイン帳の5色）。
+    キャラ別テーマはこの下に並べ、同じ変数名で上書きする。
 */
 :root {
     /* 役割色 */
@@ -64,13 +66,67 @@
     --color_craft: #d6c3a0;
     --color_sheet: #EAECFA;
     --color_red: #AA3322;
-    /* 港湾管理局・秘密輸送機関 */
-    --color_ink: #315B60;
-    --color_base: #E8E1CF;
-    --color_base_sub: #292F32;
-    --color_accent: #C66F45;
-    --color_aux: #A7B1A0;
-    /* TODO ほかのテーマも、同じ変数名で追加する */
+    /* 港湾管理局・秘密輸送機関（Notionデザイン帳の5色） */
+    --color_ink: #315B60;      /* 深青緑 */
+    --color_base: #E8E1CF;     /* 船舶書類色 */
+    --color_base_sub: #292F32; /* 暗色インク */
+    --color_accent: #C66F45;   /* 信号錆色 */
+    --color_aux: #A7B1A0;      /* 防錆グレー */
+    /* ほかのカラーセット候補（Notionデザイン帳より。使うときはコメントを外して上の5変数と入れ替える）
+       旧式官庁・秘密文書保管庫
+    --color_ink: #593C45;      葡萄酒色
+    --color_base: #E7DCCB;     羊皮紙色
+    --color_base_sub: #29272B; 墨黒
+    --color_accent: #B18A56;   古真鍮
+    --color_aux: #7C8170;      灰緑
+       観測所・奇妙な研究資料
+    --color_ink: #53636B;      観測青灰
+    --color_base: #E5E3D6;     資料白
+    --color_base_sub: #34363A; 暗灰
+    --color_accent: #B17B5A;   標本茶
+    --color_aux: #8E9279;      セージ
+       工業製品・貨物管理（inkとbase_subは同じ色）
+    --color_ink: #252B28;      チャコール
+    --color_base: #C7BFA9;     貨物ラベル色
+    --color_base_sub: #252B28; チャコール
+    --color_accent: #C28D45;   工業琥珀
+    --color_aux: #777C70;      グレーグリーン
+    --color_unique_A: #6D7773; 鋼材グレー（unique候補）
+       諜報機関・夜間通信（inkとbase_subは同じ色）
+    --color_ink: #202B35;      夜間紺
+    --color_base: #D6D0BD;     通信紙グレー
+    --color_base_sub: #202B35; 夜間紺
+    --color_accent: #B58B50;   真鍮色
+    --color_aux: #526B70;      通信青灰
+    --color_unique_A: #8A9A9A; 信号グレー（unique候補）
+       野戦司令部・機密文書（inkとbase_subは同じ色）
+    --color_ink: #26352E;      黒緑
+    --color_base: #D5CEB8;     古紙ベージュ
+    --color_base_sub: #26352E; 黒緑
+    --color_accent: #B18A4B;   琥珀色
+    --color_aux: #65715B;      オリーブ
+    --color_unique_A: #8B806B; 灰褐色（unique候補）
+       薬品保管庫・古い研究機関（inkとbase_subは同じ色）
+    --color_ink: #3A302D;      焦茶
+    --color_base: #E0D4B9;     薬包紙色
+    --color_base_sub: #3A302D; 焦茶
+    --color_accent: #A66F55;   赤錆色
+    --color_aux: #777B61;      苔色
+    --color_unique_A: #89908A; 標本灰（unique候補）
+       秘密基地・玩具メーカー（inkとbase_subは同じ色）
+    --color_ink: #30352F;      煤けた黒緑
+    --color_base: #E5DCC5;     生成り
+    --color_base_sub: #30352F; 煤けた黒緑
+    --color_accent: #B77B70;   くすみピンク
+    --color_aux: #8B9272;      淡オリーブ
+    --color_unique_A: #D0A957; 玩具の黄（unique候補）
+       アクセントが2色あり割り当て未定のもの
+       ・玩具メーカー・秘密基地の備品：ミルク色 #E8DFCC／深緑 #536C59／黄緑灰 #A4A878／テラコッタ #C87D68／玩具の黄 #D2A94E
+       ・工場の安全標識・技術開発部門：機器ラベル色 #E4E0D5／鋼青緑 #3F5555／機械灰 #9DA39B／警告黄 #D69A3D／警告赤 #A85D50
+    */
+    /* キャラ色の初期値（パレット内の色を流用） */
+    --color_unique_A: #315B60;
+    --color_unique_B: #A7B1A0;
 }
 .MSD {
     --color_ink: #45513d;
