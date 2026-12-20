@@ -159,7 +159,7 @@
 .chara_intro_A .chara1 .text.memo {
     z-index: 2;
     width: 58%;
-    min-height: 20rem;
+    min-height: 23rem;
     top: 8rem;
     padding-left: 1.2em;
     cursor: pointer;
@@ -238,13 +238,13 @@
     font-size: 1rem;
     line-height: 1.25;
     overflow-wrap: anywhere;
+    flex-direction: column;
     transform: rotate(-2deg);
 }
 .chara_intro_A .chara2 .profile.A p span {
     display: block;
-    position: absolute;
     width: 7rem;
-    top: 3rem;
+    margin-top: 0.3rem;
     font-size: 0.7rem;
     line-height: 1.25;
 }
