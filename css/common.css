@@ -461,6 +461,9 @@ nav details .file:nth-child(4) {
         1px 0px 0px var(--color_base_sub), -1px 0px 0px var(--color_base_sub),
         0px 1px 0px var(--color_base_sub), 0px -1px 0px #000;
 }
+.marker_ls {
+    background: linear-gradient(transparent 50%, var(--color_unique_B) 50%);
+}
 .kuronuri {
     display: inline;
     width: inherit;
