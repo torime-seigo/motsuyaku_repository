@@ -425,10 +425,10 @@ nav details .file:nth-child(4) {
 .shadow {
     /* 付箋などの影演出 */
     text-shadow:
-        1px 1px 0px var(--color_unique_A), -1px -1px 0px var(--color_unique_A),
-        -1px 1px 0px var(--color_unique_A), 1px -1px 0px var(--color_unique_A),
-        1px 0px 0px var(--color_unique_A), -1px 0px 0px var(--color_unique_A),
-        0px 1px 0px var(--color_unique_A), 0px -1px 0px #000;
+        1px 1px 0px var(--color_base_sub), -1px -1px 0px var(--color_base_sub),
+        -1px 1px 0px var(--color_base_sub), 1px -1px 0px var(--color_base_sub),
+        1px 0px 0px var(--color_base_sub), -1px 0px 0px var(--color_base_sub),
+        0px 1px 0px var(--color_base_sub), 0px -1px 0px #000;
 }
 .memo {
     width: 66%;
@@ -456,10 +456,10 @@ nav details .file:nth-child(4) {
     font-size: 2rem;
     line-height: 2.5rem;
     text-shadow:
-        1px 1px 0px var(--color_unique_A), -1px -1px 0px var(--color_unique_A),
-        -1px 1px 0px var(--color_unique_A), 1px -1px 0px var(--color_unique_A),
-        1px 0px 0px var(--color_unique_A), -1px 0px 0px var(--color_unique_A),
-        0px 1px 0px var(--color_unique_A), 0px -1px 0px #000;
+        1px 1px 0px var(--color_base_sub), -1px -1px 0px var(--color_base_sub),
+        -1px 1px 0px var(--color_base_sub), 1px -1px 0px var(--color_base_sub),
+        1px 0px 0px var(--color_base_sub), -1px 0px 0px var(--color_base_sub),
+        0px 1px 0px var(--color_base_sub), 0px -1px 0px #000;
 }
 .kuronuri {
     display: inline;
