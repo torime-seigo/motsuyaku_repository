@@ -79,7 +79,7 @@
     background: var(--color_aux_light);
     transform: rotate(6deg);
     font-family: var(--font_DelaGothic);
-    color: var(--color_unique_A);
+    color: var(--color_base_sub);
     font-size: 2rem;
 }
 .chara_intro summary h2.B {
@@ -183,7 +183,7 @@
     transform: rotate(1deg);
 }
 .chara_intro_A .chara2>* {
-    color: var(--color_unique_A);
+    color: var(--color_base_sub);
     font-size: 1rem;
 }
 .chara_intro_A .chara2>h2 {
@@ -314,7 +314,7 @@
     font-family: var(--font_ZenKurenaido);
 }
 .chara_intro_A .area.chara3 dd h3 {
-    color: var(--color_unique_A);
+    color: var(--color_base_sub);
     font-family: var(--font_YuseiMagic);
     font-weight: 600;
 }
@@ -369,7 +369,7 @@
     overflow-wrap: anywhere;
     text-align: right;
     font-weight: 600;
-    color: var(--color_unique_A);
+    color: var(--color_base_sub);
     margin-top: -0.6rem;
     font-family: var(--font_YuseiMagic);
 }
