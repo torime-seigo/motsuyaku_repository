@@ -139,6 +139,14 @@
     --color_aux_light: #cfdbc0;
     --color_aux_dark: #45513d;
 }
+.RKU {
+    --color_unique_A: #eaaa85;
+    --color_unique_B: #cab5aa;
+    --color_base: #e8eae5;
+    --color_base_sub: #d39117;
+    --color_aux_light: #ead9c3;
+    --color_aux_dark: #866851;
+}
 /* 汎用設定 */
 html {
     font-size: 3.2vw;
