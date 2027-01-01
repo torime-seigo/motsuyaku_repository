@@ -147,6 +147,14 @@
     --color_aux_light: #ead9c3;
     --color_aux_dark: #866851;
 }
+.KAI {
+    --color_unique_A: #6792b6;
+    --color_unique_B: #cab5aa;
+    --color_base: #e8eae5;
+    --color_base_sub: #6792b6;
+    --color_aux_light: #c6d6dc;
+    --color_aux_dark: #456d7d;
+}
 /* 汎用設定 */
 html {
     font-size: 3.2vw;
