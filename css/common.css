@@ -484,7 +484,8 @@ nav details .file:nth-child(4) {
     display: inline;
     width: inherit;
     background-color: var(--color_black);
-    border: solid 0.1rem var(--color_black);
+    border-left: solid 0.1rem var(--color_black);
+    border-right: solid 0.1rem var(--color_black);
 }
 /* Muse修正版：環境による文字の拡大率ブレを抑える（見た目の演出は維持） */
 html {
